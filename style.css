@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color:#fffbe3;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.container{
+    background-color: #ffffff;
+    
+    width: 500px;
+    padding: 30px;
+
+    border-radius: 10px;
+    box-shadow:0px 5px 20px rgba(0,0,0,0.2);
+}
+
+.primeiro{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+input:hover{
+    background-color: aqua;
+    cursor: pointer;
+    color: aqua;
+}
